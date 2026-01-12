@@ -1,0 +1,177 @@
+what is react ?
+react is a JavaScri[t library 
+used to build user inteface.
+especially single-page applications (SPAs)
+
+
+why React exist?
+
+traditional JS:
+-manually update DOM
+-messy event handling 
+hard to scale 
+
+React:
+UI IS BROKEN INTO COMPONENTS 
+UI updates automatically when data changes 
+much easier to reason about  comples applications
+
+
+history of react:
+
+origin and invention(2011-2013)
+->2011 created at face book by jordan walke (inspired by XHP , a php component framework)
+->2012 used internally in facebook news feed.
+->2013 opensourcd at JSCONf us
+    ->JSX (HTML JS) was initially controversial.
+
+-> Growth &Adoption (2014 -2016)
+-2014 used in instagram.com
+-> 2015 react naive announced (react for mobile)
+->2016 create react app launched for bootstrapping react app 
+
+->Modern Evolution:
+    2019- hooks intrduced in React 16.8, revolutionizing stae management in functional COMPONENTS
+    -today react powers facebook, instagram, netflix, airbnb and more 
+    its also the core of next.js the most popular full stack react framework
+    
+
+
+
+React, DOM and JS essentials
+
+understanding the DOM in React
+virtual DOM
+-- a lightweigth js object representing the UI
+stored in memory as JS Object 
+very fast to update
+used with react (react.createElemmr or JSX)
+WHat is it ? a virtual copy of the real DOM kept in memory 
+
+example:
+{
+    type:'hi',
+    props:{
+        children:'hello world'
+    }
+}
+
+summary 
+
+feature         virtual DOM         Real DOM
+------------------------------------------------
+speed       |   fast            | slow
+storage     |   in memory       | browser
+updates     |   smart diffing   | full re render
+manipulation|   rect logic      | browser api 
+-------------------------------------------------
+
+
+
+
+Library vs framework
+
+library- like your toy box
+you use only what you want 
+you control the flow 
+example: react, lodash, jquery , axios
+
+
+
+framework - like LEGO instructions
+
+structure is defined 
+you follow the rules 
+example : angular, express, Django 
+
+
+what is CDN ?
+
+CDN = content delivery network 
+network of global servers that deliver content faster 
+
+
+benifit:
+
+faster load times 
+reduced server load 
+better availability 
+ 
+
+
+ why React is clled "React" ?
+
+ reacts to data changes by updating UI effiently using Virtual DOM 
+
+
+ difference between react and reactDOM
+
+ -> react =  core logic (component , hook, state)
+ -> reactDOM = connects react with the actual DOM
+
+ react.development.js vs react.production.js
+------------------------------------------------------------------
+ file               purpose             minifed         warning
+------------------------------------------------------------------
+ development       dev mode             no              yes
+ production         live mode           yes             no 
+
+------------------------------------------------------------------
+
+
+react element is an object not html 
+react only run inside the root elements
+
+
+
+JSX vs React.createElement
+
+react.createElement is verbose
+JSX makes code easier to write and understand 
+
+ex :  const heading = <h1> Hello World From React</h1>;
+
+
+bundlers your Shipping department 
+
+a bundler is your source assets and outputs an optimised bundle that browsers can download 
+
+typical pipeline:
+react every import / require 
+transpile (JSX->JS,TS->JS, etc)
+concatenate /code-split 
+minify & tree shake unused code 
+generate hashed filenames for long term caching
+sevrve with HMR (hot module Replacement ) during development  
+
+
+bundler                        highlights
+Webpack             the most flexible & battle-tested large plugin ecosystem 
+Vite                Next-gen, instant dev server via native ES modules, uses ROLLup for production React app is depreciated is EOL end of life  
+Parcel              zero config smart defaults blazing fast builds thanks to a C++ core great for beginners 
+
+
+dependencies vs dev dependencies
+
+purpose                                     install command                                         stored understand
+
+runtime/production code                     npm install axios                                       dependencies
+tooling needed only while developing        npm install -D eslint(alias: --save-dev)                devdependencies
+
+npm uninstall <package-name>
+
+
+
+
+version ranges :  ^ versus ~
+
+symbol                  allows updates                      example "react:17.0.1" allows
+
+^caret                  minor and patches versions              17.0.2, 17.1.0 .... but not 18.0.0
+~tilda                  patch versions only                     17.0.2, 17.0.9 .... but not 17.1.0
+
+
+use ^ for most libraries, switch to ~ when you must lock down to patch versions 
+
+19.2.5
+semver
